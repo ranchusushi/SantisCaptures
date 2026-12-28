@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a session | Santi's Captures</title>
+<meta name="description" content="Santi's Captures: photography by Santiago De Leon in Brownsville, Texas.">
+<link rel="icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="book">
+<header>
+  <nav class="menu" aria-label="Main"><a href="index.html">Home</a><a href="work.html">Work</a><a href="about.html">About</a><a href="book.html" aria-current=page>Book / Contact</a></nav>
+  <a class="logo" href="index.html"><img src="images/logo.png" alt="Santi's Captures"></a>
+</header>
+<main>
+<h1>Contact</h1>
+<p class="lead">To book a session, fill in these three things. Then send the message by email or Instagram DM.</p>
+<div class="booking">
+  <form id="booking" class="card" novalidate>
+    <fieldset>
+      <legend>Type of shoot</legend>
+      <div class="choices">
+        <label><input type="radio" name="type" value="Graduation"><span>Graduation</span></label>
+        <label><input type="radio" name="type" value="Birthday"><span>Birthday</span></label>
+        <label><input type="radio" name="type" value="Personal portraits"><span>Personal portraits</span></label>
+        <label><input type="radio" name="type" value="Sports or band"><span>Sports or band</span></label>
+        <label><input type="radio" name="type" value="Other"><span>Something else</span></label>
+      </div>
+      <input type="text" id="other" placeholder="What kind of shoot?" aria-label="What kind of shoot?" hidden>
+    </fieldset>
+    <label class="field">Desired date<input type="date" id="date"></label>
+    <label class="field">Total number of photos you want<input type="number" id="count" min="1" step="1" inputmode="numeric"></label>
+  </form>
+  <div class="note">
+    <h2>Your message</h2>
+    <p id="preview"></p>
+    <p id="status" role="status"></p>
+    <button type="button" class="send" id="send-email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg>Email it</button>
+    <button type="button" class="send" id="send-ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Copy and open Instagram</button>
+    <p class="small">On Instagram, tap Message on the profile and paste.</p>
+  </div>
+</div>
+</main>
+<footer>
+  <a class="icon" data-link="instagram" href="https://www.instagram.com/santis_captures/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg><span>@santis_captures</span></a>
+  <a class="icon" data-link="email" href="mailto:santiago.deleon.photography@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg><span>santiago.deleon.photography@gmail.com</span></a>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
