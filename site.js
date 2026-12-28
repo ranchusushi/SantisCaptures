@@ -11,7 +11,7 @@ const load = (file, fallback) => fetch(file, { cache: "no-cache" }).then((r) => 
 let email = "santiago.deleon.photography@gmail.com";
 let instagram = "https://www.instagram.com/santis_captures/";
 
-load("content/site.json", {}).then((site) => {
+load("site.json", {}).then((site) => {
   document.querySelectorAll("[data-text]").forEach((el) => { if (site[el.dataset.text]) el.textContent = site[el.dataset.text]; });
   email = site.email || email;
   instagram = site.instagram || instagram;
@@ -26,7 +26,7 @@ load("content/site.json", {}).then((site) => {
   if (portrait && site.portrait) portrait.replaceWith(make("img", { src: path(site.portrait), alt: "Santiago De Leon" }));
 });
 
-if ($("#scatter") || $("#galleries")) load("content/photos.json", { photos: [] }).then(({ photos }) => {
+if ($("#scatter") || $("#galleries")) load("photos.json", { photos: [] }).then(({ photos }) => {
   const list = (photos || []).filter((p) => p && p.image);
   if ($("#scatter")) scatter(list);
   if ($("#galleries")) galleries(list);
