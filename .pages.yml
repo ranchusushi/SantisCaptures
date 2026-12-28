@@ -1,0 +1,73 @@
+content:
+  - name: photos
+    label: Photos
+    type: file
+    path: photos.json
+    fields:
+      - name: photos
+        label: Photos
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.category} {fields.caption}"
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+          - name: category
+            label: Where should it show?
+            type: select
+            required: true
+            options:
+              values:
+                - value: football
+                  label: "Game Day: Football"
+                - value: band
+                  label: "Game Day: Band"
+                - value: track
+                  label: "Game Day: Track"
+                - value: basketball
+                  label: "Game Day: Basketball"
+                - value: baseball
+                  label: "Game Day: Baseball"
+                - value: animals
+                  label: "Creative: Animals"
+                - value: plants
+                  label: "Creative: Plants"
+                - value: composition
+                  label: "Creative: Light and composition"
+                - value: graduation
+                  label: "Portraits: Graduation"
+                - value: personal
+                  label: "Portraits: Personal"
+          - name: caption
+            label: Caption (optional)
+            type: string
+          - name: featured
+            label: Show on the home page
+            type: boolean
+  - name: site
+    label: Text and contact info
+    type: file
+    path: site.json
+    fields:
+      - name: welcome
+        label: Home page greeting
+        type: string
+      - name: tagline
+        label: Home page line
+        type: string
+      - name: about
+        label: About me
+        type: text
+      - name: portrait
+        label: Photo of me
+        type: image
+      - name: instagram
+        label: Instagram link
+        type: string
+      - name: email
+        label: Email
+        type: string
