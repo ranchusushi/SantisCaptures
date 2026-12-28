@@ -1,3 +1,6 @@
+media:
+  input: images/uploads
+  output: images/uploads
 content:
   - name: photos
     label: Photos
